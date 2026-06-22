@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">Oech Delivery</string>
+
+    <!-- ===== ДЛЯ ЭКРАНА КОШЕЛЕК ===== -->
+    <string name="wallet_title">Мой кошелек</string>
+    <string name="balance">Баланс</string>
+    <string name="balance_amount">4 580 ₽</string>
+    <string name="card_number">**** 1234</string>
+    <string name="card_icon">Иконка карты</string>
+    <string name="transaction_history">Последние транзакции</string>
+    <string name="transaction_icon">Иконка транзакции</string>
+    <string name="transaction_shop">OECH Shop</string>
+    <string name="transaction_date_1">15.06.2024</string>
+    <string name="transaction_amount_1">-850 ₽</string>
+    <string name="transaction_replenish">Пополнение</string>
+    <string name="transaction_date_2">14.06.2024</string>
+    <string name="transaction_amount_2">+1 000 ₽</string>
+
+    <!-- ===== ДЛЯ ЭКРАНА УСПЕШНО ===== -->
+    <string name="success_icon">Иконка успеха</string>
+    <string name="delivery_success_title">Доставка выполнена!</string>
+    <string name="delivery_success_subtitle">Ваша посылка успешно доставлена</string>
+    <string name="delivery_status">Статус доставки</string>
+    <string name="delivery_progress">Доставка в процессе... 0%</string>
+    <string name="order_number">Номер заказа:</string>
+    <string name="delivery_date">Дата доставки:</string>
+    <string name="delivery_time">Время:</string>
+    <string name="btn_home">На главную</string>
+
+    <!-- ===== ДЛЯ ЭКРАНА ДОБАВЛЕНИЯ ОПЛАТЫ ===== -->
+    <string name="add_payment_title">Добавить способ оплаты</string>
+    <string name="radio_card">Банковская карта</string>
+    <string name="radio_paypal">PayPal</string>
+    <string name="radio_google_pay">Google Pay</string>
+    <string name="selected_option">Выбрано: Банковская карта</string>
+    <string name="btn_add_payment">Добавить способ оплаты</string>
+    <string name="payment_added">Способ оплаты добавлен!</string>
+
+    <!-- ===== ДЛЯ ЭКРАНА ОТСЛЕЖИВАНИЯ ===== -->
+    <string name="tracking_title">Отслеживание посылки</string>
+    <string name="order_number_label">№ заказа: #12345</string>
+    <string name="order_status">Статус: В пути</string>
+    <string name="today">Сегодня</string>
+</resources>

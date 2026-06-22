@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_wallet">
+
+    <fragment
+        android:id="@+id/navigation_wallet"
+        android:name="ui.fragments.WalletFragment"
+        android:label="Кошелек" />
+
+    <fragment
+        android:id="@+id/navigation_tracking"
+        android:name="ui.fragments.TrackingFragment"
+        android:label="Отслеживание" />
+
+    <fragment
+        android:id="@+id/navigation_add"
+        android:name="ui.fragments.AddPaymentFragment"
+        android:label="Добавить способ оплаты" />
+
+    <fragment
+        android:id="@+id/navigation_success"
+        android:name="ui.fragments.DeliverySuccessFragment"
+        android:label="Доставка успешна" />
+
+</navigation>

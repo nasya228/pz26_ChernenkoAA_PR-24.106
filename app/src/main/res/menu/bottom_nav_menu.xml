@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- ===== ПУНКТ 1: КОШЕЛЕК ===== -->
+    <item
+        android:id="@+id/navigation_wallet"
+        android:icon="@drawable/ic_wallet"
+        android:title="Кошелек" />
+
+    <!-- ===== ПУНКТ 2: ОТСЛЕЖИВАНИЕ ===== -->
+    <item
+        android:id="@+id/navigation_tracking"
+        android:icon="@drawable/ic_tracking"
+        android:title="Отслеживание" />
+
+    <!-- ===== ПУНКТ 3: ДОБАВИТЬ ===== -->
+    <item
+        android:id="@+id/navigation_add"
+        android:icon="@drawable/ic_add"
+        android:title="Добавить" />
+
+    <!-- ===== ПУНКТ 4: УСПЕШНО ===== -->
+    <item
+        android:id="@+id/navigation_success"
+        android:icon="@drawable/ic_success"
+        android:title="Успешно" />
+
+</menu>
